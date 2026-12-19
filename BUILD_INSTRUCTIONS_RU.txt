@@ -1,0 +1,36 @@
+NEON VOICE PRO — Windows 11 x64 build kit
+
+WHY THIS IS A BUILD KIT, NOT AN EXE
+This package was prepared in a Linux environment. PyInstaller does not cross-compile a Windows EXE from Linux. A real Windows build must run on Windows. The included GitHub Actions workflow does that on a hosted Windows runner.
+
+OPTION A — BUILD DIRECTLY ON YOUR WINDOWS 11 PC
+1. Install 64-bit Python 3.11 from https://www.python.org/downloads/windows/
+2. During setup, enable "Add Python to PATH".
+3. Extract this ZIP.
+4. Double-click BUILD_EXE.bat.
+5. The executable will appear at dist\NeonVoicePro.exe.
+
+OPTION B — BUILD USING GITHUB'S WINDOWS RUNNER
+1. Create a new GitHub repository.
+2. Upload the contents of this folder, including the hidden .github folder.
+3. Open the repository's Actions tab.
+4. Select "Build NEON VOICE PRO for Windows 11".
+5. Click "Run workflow" if it did not start automatically.
+6. When the run completes, open it and download the artifact named
+   NeonVoicePro-Windows11-x64. It contains NeonVoicePro.exe.
+
+ACTIONS
+The workflow is configured to run on pushes to main and manually from Actions.
+GitHub account and repository are required for Option B.
+
+VIRTUAL MICROPHONE FOR DISCORD/GAMES
+Install VB-CABLE from https://vb-audio.com/Cable/
+Select the physical microphone as INPUT and "CABLE Input" as OUTPUT in the app.
+Select "CABLE Output" as the microphone in Discord/game.
+
+NOTES
+- This builds a Windows x64 executable; it is not digitally signed.
+- Windows SmartScreen may show an unknown-publisher warning for unsigned personal builds.
+- The app requires microphone permission for desktop apps.
+- The audio effect engine is a lightweight real-time processor, not a trained AI voice-cloning engine.
+- Character-inspired presets are stylized effects, not exact voice replicas.
