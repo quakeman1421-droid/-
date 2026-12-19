@@ -99,7 +99,7 @@ class NeonVoice:
             "3   In Discord / your game, select 'CABLE Output' as microphone.\n"
             "4   Press START PROCESSING and check the app's mic test."
         )
-        self.txt(left, guide, 9, TEXT, justify="left", line spacing=7).pack(anchor="w", pady=(9, 16))
+        self.txt(left, guide, 9, TEXT, justify="left").pack(anchor="w", pady=(9, 16))
         self.txt(left, "TIP", 9, GREEN, True).pack(anchor="w")
         self.txt(left, "Use headphones to prevent speaker audio feeding back into the mic.",
                  9, MUTED, wraplength=500, justify="left").pack(anchor="w", pady=(4, 0))
